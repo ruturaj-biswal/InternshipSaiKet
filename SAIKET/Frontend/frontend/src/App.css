@@ -1,0 +1,47 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  background: #222;
+  padding: 10px 20px;
+}
+
+.nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.container {
+  padding: 30px;
+  max-width: 400px;
+  margin: auto;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form input {
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.form button {
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+}
+
+@media (max-width: 600px) {
+  .nav {
+    flex-direction: column;
+  }
+}
