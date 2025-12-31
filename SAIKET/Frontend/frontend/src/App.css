@@ -1,47 +1,157 @@
-body {
-  font-family: Arial;
+/* ===============================
+   Global Styles
+================================ */
+* {
   margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   background: #f4f4f4;
 }
 
+/* ===============================
+   Navbar (optional if you use)
+================================ */
 .nav {
   display: flex;
   justify-content: space-between;
-  background: #222;
-  padding: 10px 20px;
+  align-items: center;
+  background: #111;
+  padding: 12px 20px;
+}
+
+.nav h2 {
+  color: #fff;
 }
 
 .nav a {
-  color: white;
-  margin-left: 15px;
+  color: #fff;
   text-decoration: none;
+  margin-left: 15px;
+  font-size: 14px;
 }
 
-.container {
-  padding: 30px;
-  max-width: 400px;
-  margin: auto;
+.nav a:hover {
+  text-decoration: underline;
 }
 
-.form {
+/* ===============================
+   Home Page Styles
+================================ */
+.home-wrapper {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 20px;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 18px;
+  padding: 40px;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-card h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.glass-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* ===============================
+   Auth Pages (Login / Signup)
+================================ */
+.auth-wrapper {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  padding: 20px;
+}
+
+.auth-card {
+  max-width: 380px;
+}
+
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.auth-form {
   display: flex;
   flex-direction: column;
 }
 
-.form input {
-  padding: 10px;
-  margin: 8px 0;
-}
-
-.form button {
-  padding: 10px;
-  background: #007bff;
-  color: white;
+.auth-form input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 10px;
   border: none;
+  outline: none;
+  font-size: 14px;
 }
 
+.auth-form input::placeholder {
+  color: #666;
+}
+
+.auth-form button {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #ffffff;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* ===============================
+   Dashboard Styles (reuse)
+================================ */
+.container {
+  padding: 30px;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* ===============================
+   Responsive
+================================ */
 @media (max-width: 600px) {
-  .nav {
-    flex-direction: column;
+  .glass-card {
+    padding: 25px;
+  }
+
+  .glass-card h1 {
+    font-size: 24px;
+  }
+
+  .auth-card {
+    padding: 30px;
   }
 }

@@ -1,8 +1,13 @@
 function Home() {
   return (
-    <div className="container">
-      <h1>Welcome to SaiKet App</h1>
-      <p>This is a simple React frontend for internship task.</p>
+    <div className="home-wrapper">
+      <div className="glass-card">
+        <h1>Welcome to SaiKet App</h1>
+        <p>
+          A simple full stack application built using React, Flask, and MySQL
+          as part of my internship task.
+        </p>
+      </div>
     </div>
   );
 }
